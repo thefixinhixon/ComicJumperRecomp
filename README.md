@@ -7,6 +7,8 @@ recompiler. Comic Jumper runs on the same Twisted Pixel engine as
 ['Splosion Man](https://github.com/thefixinhixon/SplosionManRecomp), and this
 port reuses that project's fixes, launcher and options menu.
 
+[![Listed on PlayPorted](https://img.shields.io/badge/Listed_on-PlayPorted-2ea44f)](https://playported.com/ports/3444-comic-jumper-the-adventures-of-captain-smiley/)
+
 **Status:**
 
 - **Linux: playable.** Tested through the opening chapters and into level 2:
